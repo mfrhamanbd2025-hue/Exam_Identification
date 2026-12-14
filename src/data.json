@@ -1,0 +1,536 @@
+[
+ {
+  "id": "crop",
+  "title": "শস্য (বীজ)",
+  "icon": "🌾",
+  "fields": [
+   {
+    "k": "c",
+    "l": "Common Name"
+   },
+   {
+    "k": "e",
+    "l": "English Name"
+   },
+   {
+    "k": "s",
+    "l": "Scientific Name"
+   },
+   {
+    "k": "f",
+    "l": "Family"
+   }
+  ],
+  "items": [
+   {
+    "v": {
+     "c": "Dhan",
+     "e": "Rice",
+     "s": "Oryza sativa",
+     "f": "Poaceae"
+    },
+    "alt": {
+     "c": [
+      "ধান"
+     ]
+    },
+    "emoji": "🌾",
+    "hint": "ধান"
+   },
+   {
+    "v": {
+     "c": "Vutta",
+     "e": "Maize (Corn)",
+     "s": "Zea mays",
+     "f": "Poaceae"
+    },
+    "alt": {
+     "c": [
+      "ভুট্টা"
+     ]
+    },
+    "emoji": "🌽",
+    "hint": "ভুট্টা"
+   },
+   {
+    "v": {
+     "c": "Gom",
+     "e": "Wheat",
+     "s": "Triticum aestivum",
+     "f": "Poaceae"
+    },
+    "alt": {
+     "c": [
+      "গম"
+     ]
+    },
+    "emoji": "🌾",
+    "hint": "গম"
+   },
+   {
+    "v": {
+     "c": "Marua (Ragi)",
+     "e": "Finger millet",
+     "s": "Eleusine coracana",
+     "f": "Poaceae"
+    },
+    "alt": {
+     "c": [
+      "মারুয়া (রাগি)"
+     ]
+    },
+    "emoji": "🌾",
+    "hint": "মারুয়া (রাগি)"
+   },
+   {
+    "v": {
+     "c": "Moshur",
+     "e": "Lentil",
+     "s": "Lens culinaris",
+     "f": "Fabaceae"
+    },
+    "alt": {
+     "c": [
+      "মসুর"
+     ]
+    },
+    "emoji": "🫘",
+    "hint": "মসুর"
+   },
+   {
+    "v": {
+     "c": "Shorisha",
+     "e": "Mustard",
+     "s": "Brassica nigra",
+     "f": "Brassicaceae"
+    },
+    "alt": {
+     "c": [
+      "সরিষা"
+     ]
+    },
+    "emoji": "🌼",
+    "hint": "সরিষা"
+   },
+   {
+    "v": {
+     "c": "Soyabin",
+     "e": "Soybean",
+     "s": "Glycine max",
+     "f": "Fabaceae"
+    },
+    "alt": {
+     "c": [
+      "সয়াবিন"
+     ]
+    },
+    "emoji": "🫘",
+    "hint": "সয়াবিন"
+   },
+   {
+    "v": {
+     "c": "Til",
+     "e": "Sesame",
+     "s": "Sesamum indicum",
+     "f": "Pedaliaceae"
+    },
+    "alt": {
+     "c": [
+      "তিল"
+     ]
+    },
+    "emoji": "🌱",
+    "hint": "তিল"
+   },
+   {
+    "v": {
+     "c": "Shada pat",
+     "e": "White jute",
+     "s": "Corchorus capsularis",
+     "f": "Malvaceae"
+    },
+    "alt": {
+     "c": [
+      "সাদা পাট"
+     ]
+    },
+    "emoji": "🌿",
+    "hint": "সাদা পাট"
+   },
+   {
+    "v": {
+     "c": "Shon",
+     "e": "Sunhemp",
+     "s": "Crotalaria juncea",
+     "f": "Fabaceae"
+    },
+    "alt": {
+     "c": [
+      "শন"
+     ]
+    },
+    "emoji": "🌿",
+    "hint": "শন"
+   }
+  ]
+ },
+ {
+  "id": "weed",
+  "title": "আগাছা",
+  "icon": "🌿",
+  "fields": [
+   {
+    "k": "c",
+    "l": "Common Name"
+   },
+   {
+    "k": "e",
+    "l": "English Name"
+   },
+   {
+    "k": "s",
+    "l": "Scientific Name"
+   },
+   {
+    "k": "f",
+    "l": "Family"
+   }
+  ],
+  "items": [
+   {
+    "v": {
+     "c": "Mutha ghas",
+     "e": "Purple nutsedge",
+     "s": "Cyperus rotundus",
+     "f": "Cyperaceae"
+    },
+    "img": "/images/weed-1.jpg"
+   },
+   {
+    "v": {
+     "c": "Durba ghas",
+     "e": "Bermuda grass",
+     "s": "Cynodon dactylon",
+     "f": "Poaceae"
+    },
+    "img": "/images/weed-2.jpg"
+   },
+   {
+    "v": {
+     "c": "Khude shyama",
+     "e": "Jungle rice",
+     "s": "Echinochloa colona",
+     "f": "Poaceae"
+    },
+    "img": "/images/weed-3.jpg"
+   },
+   {
+    "v": {
+     "c": "Kanaibashi",
+     "e": "Benghal dayflower",
+     "s": "Commelina benghalensis",
+     "f": "Commelinaceae"
+    },
+    "img": "/images/weed-4.jpg"
+   },
+   {
+    "v": {
+     "c": "Shushni",
+     "e": "Water clover",
+     "s": "Marsilea quadrifolia",
+     "f": "Marsileaceae"
+    },
+    "img": "/images/weed-5.jpg"
+   },
+   {
+    "v": {
+     "c": "Helencha",
+     "e": "Marsh herb",
+     "s": "Enhydra fluctuans",
+     "f": "Asteraceae"
+    },
+    "img": "/images/weed-6.jpg"
+   },
+   {
+    "v": {
+     "c": "Kolmi",
+     "e": "Water spinach",
+     "s": "Ipomoea aquatica",
+     "f": "Convolvulaceae"
+    },
+    "img": "/images/weed-7.jpg"
+   },
+   {
+    "v": {
+     "c": "Dudhiya",
+     "e": "Thyme-leaved spurge",
+     "s": "Euphorbia thymifolia",
+     "f": "Euphorbiaceae"
+    },
+    "img": "/images/weed-8.jpg"
+   },
+   {
+    "v": {
+     "c": "Kesuti / Kalokeshi",
+     "e": "False daisy",
+     "s": "Eclipta prostrata (syn. E. alba)",
+     "f": "Asteraceae"
+    },
+    "img": "/images/weed-9.jpg"
+   },
+   {
+    "v": {
+     "c": "Shaknote",
+     "e": "Slender amaranth",
+     "s": "Amaranthus viridis",
+     "f": "Amaranthaceae"
+    },
+    "img": "/images/weed-10.jpg"
+   }
+  ]
+ },
+ {
+  "id": "equip",
+  "title": "ফার্ম ইকুইপমেন্ট",
+  "icon": "🚜",
+  "fields": [
+   {
+    "k": "n",
+    "l": "Equipment Name"
+   },
+   {
+    "k": "u",
+    "l": "Use",
+    "long": 1
+   }
+  ],
+  "items": [
+   {
+    "v": {
+     "n": "Khurpi",
+     "u": "A small hand tool used to remove weeds and loosen the soil around plants."
+    },
+    "img": "/images/equip-1.jpg"
+   },
+   {
+    "v": {
+     "n": "Shovels",
+     "u": "Used to dig the soil and to spread or turn soil, compost and manure."
+    },
+    "img": "/images/equip-2.jpg"
+   },
+   {
+    "v": {
+     "n": "Pruning Secateurs",
+     "u": "Used to cut unwanted branches and twigs of fruit trees and vines."
+    },
+    "img": "/images/equip-3.jpg"
+   },
+   {
+    "v": {
+     "n": "Disc Plough",
+     "u": "Used to break, turn and mix the soil, even in stony or rooted fields."
+    },
+    "img": "/images/equip-4.jpg"
+   },
+   {
+    "v": {
+     "n": "Chisel Plough",
+     "u": "Used to break hard soil layers and plough deep without turning the top soil."
+    },
+    "img": "/images/equip-5.jpg"
+   },
+   {
+    "v": {
+     "n": "Power Tiller",
+     "u": "A small diesel machine used to till and prepare land, mainly in small farms."
+    },
+    "img": "/images/equip-6.jpg"
+   },
+   {
+    "v": {
+     "n": "Tractor",
+     "u": "Used to pull farm tools and machines and to carry things on the farm."
+    },
+    "img": "/images/equip-7.jpg"
+   },
+   {
+    "v": {
+     "n": "Rice Transplanter",
+     "u": "Used to plant rice seedlings in the field in even rows."
+    },
+    "img": "/images/equip-8.jpg"
+   },
+   {
+    "v": {
+     "n": "Knapsack Sprayer",
+     "u": "A back-carried sprayer used to spray pesticides and liquid fertilizers on crops."
+    },
+    "img": "/images/equip-9.jpg"
+   },
+   {
+    "v": {
+     "n": "Combine Harvester",
+     "u": "Used to harvest, thresh and clean grain in one go."
+    },
+    "img": "/images/equip-10.jpg"
+   }
+  ]
+ },
+ {
+  "id": "fert",
+  "title": "কেমিক্যাল সার",
+  "icon": "🧪",
+  "fields": [
+   {
+    "k": "n",
+    "l": "Fertilizer Name"
+   },
+   {
+    "k": "s",
+    "l": "Source"
+   },
+   {
+    "k": "d",
+    "l": "Deficiency Symptoms",
+    "long": 1
+   }
+  ],
+  "items": [
+   {
+    "v": {
+     "n": "Urea",
+     "s": "Nitrogen (N)",
+     "d": "Old leaves turn yellow and plants grow slowly."
+    },
+    "img": "/images/fert-1.jpg"
+   },
+   {
+    "v": {
+     "n": "Muriate of potash (MOP)",
+     "s": "Potassium (K)",
+     "d": "Edges of old leaves turn brown and stems are weak."
+    },
+    "img": "/images/fert-2.jpg"
+   },
+   {
+    "v": {
+     "n": "Gypsum (Calcium sulphate)",
+     "s": "Calcium (Ca)",
+     "d": "Tips of young leaves burn and the leaves look twisted."
+    },
+    "img": "/images/fert-3.jpg"
+   },
+   {
+    "v": {
+     "n": "Zinc sulphate",
+     "s": "Zinc (Zn)",
+     "d": "Rusty brown spots on leaves (Khaira in rice) and short plants."
+    },
+    "img": "/images/fert-4.jpg"
+   },
+   {
+    "v": {
+     "n": "Boron (Borax)",
+     "s": "Boron (B)",
+     "d": "Growing tip dies and young leaves become thick and brittle."
+    },
+    "img": "/images/fert-5.jpg"
+   },
+   {
+    "v": {
+     "n": "Ferrous sulphate",
+     "s": "Iron (Fe)",
+     "d": "Young leaves turn yellow but the veins stay green."
+    },
+    "img": "/images/fert-6.jpg"
+   }
+  ]
+ },
+ {
+  "id": "man",
+  "title": "জৈব সার",
+  "icon": "🐄",
+  "fields": [
+   {
+    "k": "n",
+    "l": "Name of Organic Manure"
+   },
+   {
+    "k": "s",
+    "l": "Source"
+   },
+   {
+    "k": "d",
+    "l": "Deficiency Syndromes",
+    "long": 1
+   }
+  ],
+  "items": [
+   {
+    "v": {
+     "n": "Cow Dung",
+     "s": "Nitrogen (N)",
+     "d": "Old leaves turn yellow and plants grow slowly; soil becomes poor."
+    },
+    "img": "/images/manure-1.jpg"
+   },
+   {
+    "v": {
+     "n": "Compost",
+     "s": "Potassium (K)",
+     "d": "Leaf edges burn and stems are weak."
+    },
+    "img": "/images/manure-2.jpg"
+   },
+   {
+    "v": {
+     "n": "Poultry Manure",
+     "s": "Nitrogen (N)",
+     "d": "Old leaves turn yellow and plants grow slowly."
+    },
+    "img": "/images/manure-3.jpg"
+   },
+   {
+    "v": {
+     "n": "Mustard Oil Cake (MOC)",
+     "s": "Nitrogen (N)",
+     "d": "Old leaves turn yellow and plants grow slowly."
+    },
+    "img": "/images/manure-4.jpg"
+   },
+   {
+    "v": {
+     "n": "Blood Meal",
+     "s": "Nitrogen (N)",
+     "d": "Old leaves turn pale yellow and stems are thin."
+    },
+    "img": "/images/manure-5.jpg"
+   },
+   {
+    "v": {
+     "n": "Meat Meal",
+     "s": "Nitrogen (N)",
+     "d": "Old leaves turn yellow and plants grow slowly."
+    },
+    "img": "/images/manure-6.jpg"
+   },
+   {
+    "v": {
+     "n": "Fish Meal",
+     "s": "Nitrogen (N)",
+     "d": "Old leaves turn yellow and plants grow slowly."
+    },
+    "img": "/images/manure-7.jpg"
+   },
+   {
+    "v": {
+     "n": "Vermicompost",
+     "s": "Nitrogen (N)",
+     "d": "Old leaves turn yellow and plants are weak; leaves look pale and patchy."
+    },
+    "img": "/images/manure-8.jpg"
+   }
+  ]
+ }
+]

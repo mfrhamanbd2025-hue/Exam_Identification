@@ -1,11 +1,20 @@
-<div align="center">
+# আইডেন্টিফিকেশন এক্সাম (Identification Exam)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+B.Sc. Agriculture শিক্ষার্থীদের ব্যবহারিক ল্যাব আইডেন্টিফিকেশন পরীক্ষার অনুশীলনের জন্য মোবাইল-ফার্স্ট বাংলা ওয়েব অ্যাপ।
 
-  <h1>Built with AI Studio</h2>
+## বৈশিষ্ট্য
+- **৫টি ক্যাটাগরি**: শস্য (বীজ), আগাছা, ফার্ম ইকুইপমেন্ট, কেমিক্যাল সার এবং জৈব সার (`src/data.json`)
+- **৩টি অনুশীলন মোড**: MCQ, Write (লিখিত) ও Study
+- **স্মার্ট গ্রেডিং**: ছোট উত্তরে বানানের সামান্য ভুল (Levenshtein) ও বন্ধনী/বিকল্প উত্তর গ্রহণযোগ্য; বড় উত্তরে কীওয়ার্ড ম্যাচিং ও নিজের মতো সঠিক/ভুল পরিবর্তনের সুযোগ
+- **উইকিমিডিয়া বীজের ছবি খোঁজা**: শস্যের বীজের ছবি সরাসরি Wikimedia Commons ও Wikipedia থেকে খুঁজে সংরক্ষণ (localStorage) অথবা নিজস্ব ছবি আপলোড (IndexedDB, সর্বোচ্চ ৫০০px)
+- **লাইট ও ডার্ক থিম**: সিস্টেম অনুযায়ী স্বয়ংক্রিয় ও ম্যানুয়াল সুইচ
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## চালানোর নিয়ম
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```bash
+npm install
+npm run dev
+npm run build
+```
 
-</div>
+প্রোডাকশন বিল্ড `dist/` ফোল্ডারে তৈরি হবে, যা সরাসরি Vercel-এ স্ট্যাটিক সাইট হিসেবে ডিপ্লয় করা যায়।
